@@ -31,7 +31,7 @@ Aplikasi desktop ini digunakan sebagai anjungan pendaftaran mandiri dan loket pe
 1. Tempatkan aplikasi pada folder utama SIMRS Khanza.  
 2. Tambahkan konfigurasi yang diperlukan pada `database.xml`. Contoh parameter konfigurasi:
 ```xml
-<entry key="URLFINGERPRINTBPJS">https://fp.bpjs-kesehatan.go.id/finger-rest/</entry>
+<entry key="URLFINGERPRINTBPJS">https://github.com/aripitek/fp.bpjs-kesehatan.go.id/finger-rest/</entry>
 <entry key="URLAPLIKASIFINGERPRINTBPJS">C:\Program Files (x86)\Aplikasi Sidik Jari BPJS Kesehatan\After.exe</entry>
 <entry key="USERFINGERPRINTBPJS"></entry>
 <entry key="PASSWORDFINGERPRINTBPJS"></entry>
